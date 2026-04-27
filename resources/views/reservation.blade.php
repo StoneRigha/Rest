@@ -7,7 +7,7 @@
                             <h6>Contact Us</h6>
                             <h2>Here You Can Make A Reservation Or Just walkin to our cafe</h2>
                         </div>
-                        <p>Donec pretium est orci, non vulputate arcu hendrerit a. Fusce a eleifend riqsie, namei sollicitudin urna diam, sed commodo purus porta ut.</p>
+                        <p>Enjoy great value in a welcoming space designed for comfort. Our friendly team is always ready to assist, ensuring your visit is smooth, relaxed, and truly enjoyable.</p>
                         <div class="row">
                             <div class="col-lg-6">
                                 <div class="phone">
