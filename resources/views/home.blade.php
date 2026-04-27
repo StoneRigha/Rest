@@ -270,7 +270,7 @@ https://templatemo.com/tm-558-klassy-cafe
                                                             <h4>Fresh Chicken Salad</h4>
                                                             <p>A refreshing mix of garden-fresh vegetables and juicy chicken, lightly seasoned for a delicious, wholesome taste.</p>
                                                             <div class="price">
-                                                                <h6>KSh 300</h6>
+                                                                <h6>Ksh 300</h6>
                                                             </div>
                                                         </div>
                                                     </div>
@@ -290,7 +290,7 @@ https://templatemo.com/tm-558-klassy-cafe
                                                             <h4>Fruit Salad</h4>
                                                             <p>A refreshing mix of fresh, handpicked fruits, carefully prepared to deliver a light, vibrant, and naturally sweet experience.</p>
                                                             <div class="price">
-                                                                <h6>KSh 230</h6>
+                                                                <h6>Ksh 230</h6>
                                                             </div>
                                                         </div>
                                                     </div>
@@ -306,7 +306,7 @@ https://templatemo.com/tm-558-klassy-cafe
                                                             <h4>Eggs Omelette</h4>
                                                             <p>Freshly prepared eggs folded into a fluffy omelette, made with quality ingredients and served hot for a simple, satisfying meal.</p>
                                                             <div class="price">
-                                                                <h6>KSh 100</h6>
+                                                                <h6>Ksh 100</h6>
                                                             </div>
                                                         </div>
                                                     </div>
@@ -316,7 +316,7 @@ https://templatemo.com/tm-558-klassy-cafe
                                                             <h4>Dollma Pire</h4>
                                                             <p>Savor delicious dishes in a warm, inviting atmosphere, crafted with care to give you a memorable dining experience every time.</p>
                                                             <div class="price">
-                                                                <h6>KSh 500</h6>
+                                                                <h6>Ksh 500</h6>
                                                             </div>
                                                         </div>
                                                     </div>
@@ -326,7 +326,7 @@ https://templatemo.com/tm-558-klassy-cafe
                                                             <h4>Omelette & Cheese</h4>
                                                             <p>Fluffy omelette filled with melted cheese, prepared fresh and served hot for a satisfying start to your day.</p>
                                                             <div class="price">
-                                                                <h6>KSh 250</h6>
+                                                                <h6>Ksh 250</h6>
                                                             </div>
                                                         </div>
                                                     </div>
@@ -356,7 +356,7 @@ https://templatemo.com/tm-558-klassy-cafe
                                                             <h4>Dollma Pire</h4>
                                                             <p>A traditional dish filled with seasoned meat and vegetables, served with a side of rice for a hearty and satisfying meal.</p>
                                                             <div class="price">
-                                                                <h6>KSh 500</h6>
+                                                                <h6>Ksh 500</h6>
                                                             </div>
                                                         </div>
                                                     </div>
@@ -366,7 +366,7 @@ https://templatemo.com/tm-558-klassy-cafe
                                                             <h4>Omelette & Cheese</h4>
                                                             <p>Fluffy omelette filled with melted cheese, prepared fresh and served hot for a satisfying start to your day.</p>
                                                             <div class="price">
-                                                                <h6>KSh 250</h6>
+                                                                <h6>Ksh 250</h6>
                                                             </div>
                                                         </div>
                                                     </div>
@@ -382,7 +382,7 @@ https://templatemo.com/tm-558-klassy-cafe
                                                             <h4>Fresh Chicken Salad</h4>
                                                             <p>Made with freshly grilled chicken, crisp vegetables, and a flavorful dressing, this salad offers a perfect balance of taste and freshness.</p>
                                                             <div class="price">
-                                                                <h6>KSh 300</h6>
+                                                                <h6>Ksh 300</h6>
                                                             </div>
                                                         </div>
                                                     </div>
@@ -392,7 +392,7 @@ https://templatemo.com/tm-558-klassy-cafe
                                                             <h4>Orange Juice</h4>
                                                             <p>Freshly squeezed orange juice, made from the finest oranges for a refreshing and natural taste.</p>
                                                             <div class="price">
-                                                                <h6>KSh 50</h6>
+                                                                <h6>Ksh 50</h6>
                                                             </div>
                                                         </div>
                                                     </div>
@@ -402,7 +402,7 @@ https://templatemo.com/tm-558-klassy-cafe
                                                             <h4>Fruit Salad</h4>
                                                             <p>A refreshing mix of fresh, handpicked fruits, carefully prepared to deliver a light, vibrant, and naturally sweet experience.</p>
                                                             <div class="price">
-                                                                <h6>KSh 230</h6>
+                                                                <h6>Ksh 230</h6>
                                                             </div>
                                                         </div>
                                                     </div>
@@ -422,7 +422,7 @@ https://templatemo.com/tm-558-klassy-cafe
                                                             <h4>Eggs Omelette</h4>
                                                             <p>Freshly prepared eggs folded into a fluffy omelette, made with quality ingredients and served hot for a simple, satisfying meal.</p>
                                                             <div class="price">
-                                                                <h6>KSh 100</h6>
+                                                                <h6>Ksh 100</h6>
                                                             </div>
                                                         </div>
                                                     </div>
@@ -432,7 +432,7 @@ https://templatemo.com/tm-558-klassy-cafe
                                                             <h4>Orange Juice</h4>
                                                             <p>Freshly squeezed orange juice, made from the finest oranges for a refreshing and natural taste.</p>
                                                             <div class="price">
-                                                                <h6>KSh 50</h6>
+                                                                <h6>Ksh 50</h6>
                                                             </div>
                                                         </div>
                                                     </div>
@@ -442,7 +442,7 @@ https://templatemo.com/tm-558-klassy-cafe
                                                             <h4>Fruit Salad</h4>
                                                             <p>A refreshing mix of fresh, handpicked fruits, carefully prepared to deliver a light, vibrant, and naturally sweet experience.</p>
                                                             <div class="price">
-                                                                <h6>KSh 230</h6>
+                                                                <h6>Ksh 230</h6>
                                                             </div>
                                                         </div>
                                                     </div>
@@ -458,7 +458,7 @@ https://templatemo.com/tm-558-klassy-cafe
                                                             <h4>Fresh Chicken Salad</h4>
                                                             <p>A refreshing mix of garden-fresh vegetables and juicy chicken, lightly seasoned for a delicious, wholesome taste..</p>
                                                             <div class="price">
-                                                                <h6>KSh 350</h6>
+                                                                <h6>Ksh 350</h6>
                                                             </div>
                                                         </div>
                                                     </div>
@@ -468,7 +468,7 @@ https://templatemo.com/tm-558-klassy-cafe
                                                             <h4>Dollma Pire</h4>
                                                             <p>Savor delicious dishes in a warm, inviting atmosphere, crafted with care to give you a memorable dining experience every time.</p>
                                                             <div class="price">
-                                                                <h6>KSh 500</h6>
+                                                                <h6>Ksh 500</h6>
                                                             </div>
                                                         </div>
                                                     </div>
@@ -478,7 +478,7 @@ https://templatemo.com/tm-558-klassy-cafe
                                                             <h4>Omelette & Cheese</h4>
                                                             <p>Fluffy omelette filled with melted cheese, prepared fresh and served hot for a satisfying start to your day..</p>
                                                             <div class="price">
-                                                                <h6>KSh 100</h6>
+                                                                <h6>Ksh 100</h6>
                                                             </div>
                                                         </div>
                                                     </div>
@@ -519,7 +519,7 @@ https://templatemo.com/tm-558-klassy-cafe
                     <div class="left-text-content">
                         <p>© Copyright Klassy Cafe Co. 
                         
-                        <br>Design: TemplateMo</p>
+                        <br>STXN</p>
                     </div>
                 </div>
             </div>
